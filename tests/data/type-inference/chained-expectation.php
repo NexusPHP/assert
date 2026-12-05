@@ -27,8 +27,7 @@ function test_has_min_length_has_max_length(mixed $value): void
 function test_is_array_not_has_offset(mixed $value): void
 {
     $assert = Assert::that($value)->isArray()->not()->hasOffset('id');
-    // $assert is resolved while $value is still mixed in scope, so it stays wider.
-    assertType('Nexus\\Assert\\NegatedExpectation<array<mixed, mixed>>', $assert);
+    assertType('Nexus\\Assert\\NegatedExpectation<array<mixed~\'id\', mixed>>', $assert);
     assertType('array<mixed~\'id\', mixed>', $value);
 }
 
