@@ -24,34 +24,25 @@ parameters:
     # these errors are needed for testing runtime behaviour
     -
       identifier: method.alreadyNarrowedType
-      path: tests/ExpectationTest.php
+      paths:
+        - tests/ExpectationTest.php
+        - tests/KeysIteratingExpectationTest.php
+        - tests/NegatedExpectationTest.php
+        - tests/NullableExpectationTest.php
+        - tests/ValuesIteratingExpectationTest.php
     -
       identifier: method.impossibleType
-      path: tests/ExpectationTest.php
+      paths:
+        - tests/ExpectationTest.php
+        - tests/KeysIteratingExpectationTest.php
+        - tests/NegatedExpectationTest.php
+        - tests/NullableExpectationTest.php
+        - tests/ValuesIteratingExpectationTest.php
     -
-      identifier: method.alreadyNarrowedType
-      path: tests/NegatedExpectationTest.php
-    -
-      identifier: method.impossibleType
-      path: tests/NegatedExpectationTest.php
-    -
-      identifier: method.alreadyNarrowedType
-      path: tests/NullableExpectationTest.php
-    -
-      identifier: method.impossibleType
-      path: tests/NullableExpectationTest.php
-    -
-      identifier: method.alreadyNarrowedType
-      path: tests/KeysIteratingExpectationTest.php
-    -
-      identifier: method.impossibleType
-      path: tests/KeysIteratingExpectationTest.php
-    -
-      identifier: method.alreadyNarrowedType
-      path: tests/ValuesIteratingExpectationTest.php
-    -
-      identifier: method.impossibleType
-      path: tests/ValuesIteratingExpectationTest.php
+      identifier: staticMethod.impossibleType
+      paths:
+        - tests/ExpectationTest.php
+        - tests/KeysIteratingExpectationTest.php
   exceptions:
     check:
       throwTypeCovariance: true
